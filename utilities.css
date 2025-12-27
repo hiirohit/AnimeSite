@@ -1,0 +1,40 @@
+.flex{
+    display: flex;
+}
+.item-center{
+    align-items: center;
+}
+.justify-btw{
+    justify-content: space-between;
+}
+.btn {
+    padding: .8rem 2rem ;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 2px solid tansparent;
+    outline: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: all .3s ease;
+}
+.btn-first{
+    background-color: rgba(47, 108, 199, 0.74);
+    color: rgba(236, 208, 208, 0.936);
+}
+.btn-first:hover{
+    background-color: rgb(243, 63, 63);
+    border-color: rgb(34, 183, 138) ;
+}
+.btn-second{
+    background-color: transparent;
+    color: white;
+    border-color: aqua;
+}
+.btn-second:hover{
+    background-color: cadetblue;
+}
+.flex-1{
+    flex:2;
+}
+
+

@@ -1,0 +1,566 @@
+@import'utilities.css';
+body{
+    height: auto;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+header{
+    background-color: rgb(27, 32, 32);
+    clip-path: polygon(0 0 ,100% 0,100% 100%,70% 90%,0 100%);
+}
+header nav .logo{
+    font-size: 35px;
+    
+    
+}
+header nav .logo i:hover{
+    color: rgb(231, 240, 240);
+
+}
+header nav .logo span{
+    color: white;
+    margin: 0 15px;
+    font-family: serif;
+}
+header nav .logo i span:hover{
+    color: rgb(91, 191, 191);
+}
+.container{
+    max-width: 1152px;
+    padding: 0 15px;
+    background-color: rgb(27, 32, 32);
+    margin: 0 auto;
+}
+header nav .left a{
+    text-decoration: none;
+    margin-right: 2rem;
+    font-size: 20px;
+    
+}
+header nav .left a:hover{
+    color: rgb(224, 218, 230);
+}
+header nav .left .logo2{
+    margin-top: 0.5rem;
+}
+header nav{
+    padding: 1rem 0;
+}
+header nav .logo {
+    margin-right: 3rem;
+}
+.hero{
+    padding: 3rem 0;
+}
+.hero .left img{
+    box-shadow: 0px 2px 5px rgba(235, 198, 198, 0.646);
+}
+.hero .right{
+    color: white;
+}
+.hero .right h6{
+    font-size: 1.6rem;
+    margin: 0 10px;
+    margin-bottom: 0.5rem;
+}
+.hero .right h1{
+    font-size: 4rem;
+    margin: 0 10px;
+}
+.hero .right p{
+    font-size: 1rem;
+    margin: 0 10px;
+    margin-top: 2rem;
+}
+.hero .right button{
+    margin: 0 10px;
+    margin-top: 1rem;
+}
+.hero .right span{
+    font-size: 4rem;
+    font-weight: 600;
+    margin:0 10px;
+    
+}
+.hero .right span:hover{
+    color: aqua;
+}
+.container1{
+    max-width: 1152px;
+    padding: 0 15px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 6rem;
+}
+section{
+    padding: 6rem 0;
+}
+section .flex-1 img{
+    box-shadow: 0px 2px 5px rgb(0, 0, 0,0.9);
+}
+section .flex-1 h1{
+    margin: 0 10px;
+    font-size: 3rem;
+}
+section .flex-1 h1:hover{
+    color: burlywood;
+}
+section .flex-1 span{
+    margin: 0 10px;
+    font-size: 4rem;
+    font-weight: 500px;
+}
+section .flex-1 span:hover{
+    color: burlywood;
+}
+section .flex-1 h3{
+    margin: 0 10px;
+}
+section .flex-1 p{
+    margin: 0 10px;
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+section .flex-1 .social{
+    font-size: 30px;
+    width: fit-content;
+}
+section .flex-1 .social a{
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 100%;
+    padding: 0.5rem;
+    border-radius: 50%;
+    margin: 10px;
+}
+section .flex-1 .social a:hover{
+    background-color: aqua;
+}
+.container3{
+    max-width: 1152px;
+    padding: 2rem 2rem;
+    background-color: rgb(158, 239, 174);
+    margin: 0 auto;
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+section.services .container3 .section-heading{
+    color: #070606;
+    text-align: center;
+    padding: 15px;
+    margin-top: 25px;
+    font-size: 25px;
+    
+}
+section.services .container3 .section-heading span{
+    color: rgb(23, 192, 46);
+    font-size: 20px;
+}
+section .card-wrapper .card h4{
+    margin: 0 10px;
+}
+.section-heading + p{
+    margin-bottom: 2rem;
+    color: rgb(21, 36, 36);
+    font-family: sans-serif;
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 6rem;
+}
+section.services{
+    background-color: rgb(236, 245, 242);
+    margin-top: 2rem;
+    border-radius: 10px;
+}
+section.services .card-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-column-gap:2rem;
+    grid-row-gap: 5rem;
+    
+    
+}
+section.services .card-wrapper .card{
+    background-color: rgb(186, 130, 130);
+    padding: 1rem 2rem;
+    position: relative;
+    border-radius: 5px;
+    box-shadow: 0px 2px 5px rgb(0, 0, 0,0.9);
+    
+}
+section.services .card-wrapper .card:hover{
+    transition: all 0.3s ease;
+    transform: scale(1.1);
+    background-color: rgb(67, 125, 125);
+}
+section.services .card-wrapper .card img{
+    position: absolute;
+    top:-3.5rem;
+    left: 50%;
+    transform: translateX(-50%);
+    border: none;
+}
+section.services .card-wrapper .card h4 {
+    text-align: center;
+    font-size: 20px;
+    margin-top: 50px;
+    margin-bottom: 0.5rem;
+}
+section.services .card-wrapper .card p{
+    text-align: center;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 10px;
+}
+section.freelancer{
+    text-align: center;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),url(download.jpeg );
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: white;
+    clip-path: polygon(0 0 ,100% 0,100% 100%,65% 80%,0 100%);
+    padding-bottom: 10rem;
+}
+
+section.freelancer h1{
+    font-size: 2rem;
+    margin-bottom: .5rem;
+}
+section.freelancer h1:hover{
+    color: aqua;
+}
+section.freelancer p{
+    margin-top: 1rem;
+}
+section.freelancer button{
+    margin-top: 1rem;
+}
+section.reviews{
+    background-color: rgb(243, 237, 237);
+}
+section.reviews .container4{
+        max-width: 1152px;
+        padding: 5px 15px;
+        background-color: rgb(243, 237, 237);
+        margin: 0 auto;
+        text-align: center;
+        color: black;
+}
+section.reviews .slider .slide img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 2rem;
+}
+section.reviews .slider .slide{
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    padding: 0 10rem;
+}
+section.reviews h1{
+    font-size: 2.5rem;
+}
+section.reviews span.sp{
+    color: green;
+}
+section.reviews span{
+    font-size: 25px;
+}
+section.reviews p{
+    color: #070606;
+    font-size: 1rem;
+}
+section.reviews .slider-dots .slick-dots{
+    list-style-type: none;
+    display: flex!important;
+    justify-content: center;
+}
+section.reviews .slider-dots {
+    margin-top: 3rem;
+}
+section.reviews .slider-dots button{
+    font-size: 0;
+    width: 8px;
+    height: 5px;
+    margin-right: .3rem;
+    background-color: rgb(13, 21, 21);
+    border: none;
+    outline: none;
+    border-radius: 30%;
+    cursor: pointer;
+}
+section.reviews .slider-dots li.slick-active button{
+    background:aqua;
+    width: 20px;
+}
+section.work{
+    background-color: rgb(0, 0, 0,0.7);
+}
+section.work .container3 span{
+    color: green;
+    margin-right: 0.5rem;
+}
+section.work .card-wrapper{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 1rem;
+    padding: 10px 10px;
+    
+}
+section.work .card-wrapper .card img{
+    width: 95%;
+    height: 90%;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgb(0, 0, 0,0.7) ;    
+}
+section.work .card-wrapper .card:hover{
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+section.work .card-wrapper .card{
+    position: relative  ;
+}
+section.work .card-wrapper .card .overlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 95%;
+    height: 90%;
+    background-color:rgba(235, 198, 198, 0.646);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0;
+    transition: all .5s ease;
+}
+section.work .card-wrapper .card:hover .overlay{
+    opacity: 1;
+    
+}
+section.work .container3 h1{
+    text-align: center;
+    font-size: 3rem;
+    margin-TOP: 1rem;
+}
+section.work .container3 h1 span{
+    font-size: 2rem;
+}
+section.work .container3 p{
+    text-align: center;
+    font-size: 10px;
+    margin-bottom: 2rem;
+}
+section.blog {
+    background-color: rgb(27, 32, 32);
+    
+}
+section.blog .container7{
+    max-width: 1152px;
+    padding: 0 15px;
+    background-color: rgb(27, 32, 32);
+    margin: 0 auto;
+}
+section.blog .section-heading1{
+    text-align: center;
+    margin-bottom: 0.2rem;
+    color: white;
+    padding-top: 1rem;
+    
+}
+section.blog .section-heading1 span{
+    font-size: 15px;
+    margin-right: 0.5rem;
+    color: green;
+    
+}
+section.blog p{
+    text-align: center;
+    margin-bottom: 1rem;
+    color: white;
+}
+section.blog .card-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-gap: 2rem;
+    padding: 1rem;
+}
+section.blog .card-wrapper .card{
+    background-color: white;
+}
+section.blog .card-wrapper .card .card-contant{
+    padding: 1rem;
+}
+section.blog .card-wrapper .card .card-contant p{
+    color: #070606;
+    text-align: justify;
+    font-size: 1.2rem;
+}
+section.blog .card-wrapper .card .card-contant h1{
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    margin-left: 0.5rem;
+}
+section.blog .card-wrapper .card .card-contant span{
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    font-weight: 400;
+    margin-left: 0.5rem;
+}
+section.blog .card-wrapper .card .card-contant a{
+    color: #070606;
+    text-decoration: none;
+    margin-left: 0.5rem;
+}
+.container6{
+    max-width: 1152px;
+    padding: 0 15px;
+    background-color: white;
+    margin: 0 auto;
+}
+section.contact{
+    background-color: white;
+}
+section.contact .section-heading2{
+    text-align: center;
+    padding-top: 1rem;
+    font-size: 3rem;
+}
+section.contact .section-heading2 span{
+    margin-left: 1rem;
+    color: green;
+}
+section.contact p{
+    color: #070606;
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: 1.2rem;
+}
+section.contact .card-wrapper{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+section.contact .card-wrapper .card{
+    text-align: center;
+}
+section.contact .card-wrapper .card img{
+    margin-bottom: 3rem;
+}
+section.contact .card-wrapper .card img:hover{
+    transform: scale(1.1);
+    transition: all 0.3 ease;
+}
+section.contact .card-wrapper .card h1{
+    margin-bottom: 1rem;
+    font-weight: 200px;
+}
+section.contact .card-wrapper .card h5{
+    color: rgba(185, 168, 145, 0.865);
+    margin-bottom: 2rem;
+}
+section.contact .input-wrap{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    grid-gap: 2rem;
+    margin-bottom: 1rem;
+}
+section.contact .input-wrap .input10:hover{
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+}
+section.contact .input-wrap2{
+    display: flex;
+    flex-direction: column;
+}
+section.contact .input-wrap2 .input11:hover{
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+}
+section.contact .input-wrap2 input{
+    margin-bottom: 1rem;
+    border-radius: 1rem;
+    border:  0.2px solid rgb(214, 198, 198);
+    font-weight: 600;
+}
+section.contact .input-wrap2 input:focus{
+    outline: none;
+}
+section.contact input{
+    padding: 1rem;
+    border-radius: 1rem;
+    border:  0.2px solid rgb(214, 198, 198);
+    font-weight: 600;
+}
+section.contact input:focus{
+    outline: none;
+}
+section.contact textarea{
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border:  0.2px solid rgb(214, 198, 198);
+    font-weight: 600;
+    border-radius: 1rem;
+}
+section.contact textarea:focus{
+    outline: none;
+}
+section.contact button{
+    border: none;
+    border-radius: 1rem;
+}
+section.contact button:hover{
+    color: #070606;
+    background-color: aqua;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+}
+section.contact .btn-wrap{
+    text-align: center;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    padding: 1rem 0;
+}
+footer i,p{
+    margin: 0.5rem;
+    color: aliceblue;
+}
+footer i{
+    color: aqua;
+    font-size: 2rem;
+    margin: 1rem;
+}
+footer i:hover{
+    color: white;
+}
+footer span{
+    color: white;
+    margin-left: 0.5rem;
+    font-size: 1.3rem;
+}
+section.container10{
+    width: 100%;
+    padding: 0;
+    background-color: black;
+    position: absolute;
+}
+section.container10 .anime{
+    height: 4rem;
+    position: relative;
+    animation: drive 5s linear infinite;
+}
+@keyframes drive{
+    0%{left: 0;}
+    100%{left: 89%;}
+}
